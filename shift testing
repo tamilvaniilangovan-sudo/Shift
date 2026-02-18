@@ -1,0 +1,23 @@
+Difference between Shift-Left Testing and Shift-Right Testing?
+
+  Basis of Comparison          Shift-Left Testing                          Shift-Right Testing                     
+| -------------------   -------------------------------------------   ---------------------------------------- |
+| Definition            Testing performed early in the SDLC           Testing performed after deployment       |
+| Stage                 Requirement, design, and development phase    Production or post-production phase      |
+| Objective             Prevent defects early                         Detect and monitor real-world issues     |
+| Focus                 Code quality and early bug detection          User experience and system performance   |
+| Environment           Development / Testing environment             Production environment                   |
+| Techniques Used       Unit testing, TDD, static code analysis, CI   A/B testing, canary releases, monitoring |
+| Cost of Fixing Bugs   Low                                           High                                     |
+| Risk Level            Lower risk                                    Higher risk                              |
+| Feedback Type         Developer feedback                            Real user feedback                       |
+| Approach Type         Proactive                                     Reactive                                 |
+
+Explain in Detail about API?
+*An API (Application Programming Interface) is a set of rules and protocols that allows one software application to communicate with another. 
+*It defines how requests are made, how data is exchanged, and how responses are returned.
+*APIs work on a request–response mechanism, where the client sends a request to the API,the API processes it by interacting with the server or database, and then sends back the appropriate response.
+*APIs are widely used in web and mobile applications to enable functionalities such as payment processing, login authentication, data retrieval, and third-party integrations. 
+*There are different types of APIs, including Open (public) APIs, Internal (private) APIs, Partner APIs, and Composite APIs.
+*The advantages of APIs include faster development, system integration, scalability, automation, and improved user experience.
+*APIs may also present challenges such as security risks, dependency on external services, and maintenance issues
